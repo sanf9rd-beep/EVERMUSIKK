@@ -1,0 +1,10 @@
+name: EverMusic
+version: '1.0'
+main: musik.EverMusic
+api-version: '1.21'
+depend: [voicechat]
+libraries: ['javazoom:jlayer:1.0.1']
+commands:
+  musik:
+    description: Buka menu musik
+    usage: /musik [judul | stop]
