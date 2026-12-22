@@ -3,6 +3,7 @@ version: '1.0'
 main: musik.EverMusic
 api-version: '1.21'
 depend: [voicechat]
+softdepend: [PlaceholderAPI]
 libraries: ['javazoom:jlayer:1.0.1']
 commands:
   musik:
